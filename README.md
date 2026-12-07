@@ -22,3 +22,6 @@
 
 ## انتشار
 برای استفاده از GitHub Pages، مخزن باید عمومی باشد و Pages برای شاخه `main` و پوشه ریشه تنظیم شود.
+
+
+<!-- Pages deployment trigger -->
