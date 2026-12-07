@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="MUSIC LAND؛ آرشیو موسیقی در سبک‌های گوناگون، پخش و دانلود آهنگ‌های مجاز.">
+<meta name="theme-color" content="#07100a">
+<title>MUSIC LAND | موزیک‌لند</title>
+<style>
+:root{color-scheme:dark;--bg:#07100a;--panel:#101b13;--line:#263c2c;--green:#20e879;--muted:#a9b8ad}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% 0,#17482b 0,transparent 35%),var(--bg);color:#f3fff5;font-family:Tahoma,Arial,sans-serif}
+.wrap{width:min(1050px,92%);margin:auto}header{border-bottom:1px solid var(--line);background:#07100aee;position:sticky;top:0}.nav{height:68px;display:flex;align-items:center;justify-content:space-between}.logo{font-size:23px;font-weight:900}.logo span{color:var(--green)}nav{display:flex;gap:20px;font-size:14px;color:#d1dfd4}a{color:inherit;text-decoration:none}
+.hero{padding:60px 0 38px;display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center}.tag{color:var(--green);font-size:13px;font-weight:bold}h1{font-size:clamp(34px,5vw,56px);line-height:1.45;margin:12px 0}h1 span{color:var(--green)}p{color:var(--muted);line-height:2}.visual{height:240px;border:1px solid #31573a;border-radius:25px;background:linear-gradient(145deg,#17462a,#0b130d);display:grid;place-items:center}.vinyl{width:170px;height:170px;border-radius:50%;border:8px solid #26372a;background:repeating-radial-gradient(circle,#111 0 7px,#333 8px 9px);display:grid;place-items:center}.vinyl:after{content:"";width:42px;height:42px;border-radius:50%;background:var(--green)}
+h2{font-size:23px}.search{display:flex;gap:9px;margin:20px 0}.search input{flex:1;min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:14px;color:white}.search button{background:var(--green);color:#061109;border:0;border-radius:11px;padding:12px 18px;font-weight:bold}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0 22px}.filter{background:var(--panel);border:1px solid var(--line);color:#d5e0d8;border-radius:25px;padding:9px 14px}.filter.active{border-color:var(--green);color:var(--green)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.track{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:14px;display:flex;gap:12px;align-items:center}.cover{width:56px;height:56px;flex-shrink:0;border-radius:11px;background:linear-gradient(135deg,#1d6038,#0c1710);display:grid;place-items:center;color:var(--green);font-size:25px}.meta{min-width:0}.meta strong{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.meta small{display:block;color:var(--muted);margin:7px 0}.meta audio{width:100%;height:30px}.download{display:inline-block;margin-top:7px;background:var(--green);color:#061109;border-radius:8px;padding:7px 10px;font-size:12px;font-weight:bold}
+.notice{margin:32px 0;padding:15px;border:1px solid var(--line);border-radius:13px;color:var(--muted);font-size:13px;line-height:2}footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:12px}
+@media(max-width:720px){.hero{grid-template-columns:1fr;padding-top:38px}.grid{grid-template-columns:repeat(2,1fr)}nav{display:none}}@media(max-width:500px){.grid{grid-template-columns:1fr}}
+</style></head>
+<body><header><div class="wrap nav"><a class="logo" href="#"><span>♪</span> MUSIC LAND</a><nav><a href="#home">خانه</a><a href="#songs">آهنگ‌ها</a><a href="#about">درباره</a></nav></div></header>
+<main class="wrap" id="home"><section class="hero"><div><div class="tag">MUSIC • PLAY • DISCOVER</div><h1>موسیقی مورد علاقه‌ات<br><span>اینجا پیدا می‌شه</span></h1><p>از پاپ و رپ تا سنتی، خارجی و بی‌کلام؛ جستجو کن، گوش بده و آهنگ‌هایی را که اجازه انتشارشان را داری دانلود کن.</p><div class="search"><input id="q" placeholder="نام آهنگ یا خواننده..." aria-label="جستجو"><button id="searchBtn">جستجو</button></div></div><div class="visual"><div class="vinyl"></div></div></section>
+<section id="songs"><h2>آهنگ‌ها</h2><div class="filters" id="filters"></div><div class="grid" id="list"></div></section>
+<section class="notice" id="about"><b style="color:var(--green)">به MUSIC LAND خوش آمدی</b><br>آهنگ‌ها پس از اضافه شدن توسط مدیر در این صفحه نمایش داده می‌شوند. در این نسخه هنوز پنل آپلود خصوصی فعال نیست. برای افزودن آهنگ فعلاً باید فهرست tracks.js و لینک مستقیم فایل صوتی به‌روزرسانی شود. فقط فایل‌هایی را بارگذاری کن که حق انتشارشان را داری.</section></main>
+<footer><div class="wrap">© <span id="year"></span> MUSIC LAND</div></footer>
+<script src="tracks.js"></script><script>
+let genre='همه';const genres=['همه','پاپ','رپ','سنتی','خارجی','بی‌کلام'];
+function render(){const fs=document.getElementById('filters');fs.innerHTML='';genres.forEach(g=>{const b=document.createElement('button');b.className='filter'+(g===genre?' active':'');b.textContent=g;b.onclick=()=>{genre=g;render()};fs.append(b)});
+const q=document.getElementById('q').value.trim().toLowerCase();const data=(window.TRACKS||[]).filter(t=>(genre==='همه'||t.genre===genre)&&[t.title,t.artist,t.genre].join(' ').toLowerCase().includes(q));const list=document.getElementById('list');list.innerHTML='';
+if(!data.length){list.innerHTML='<p>هنوز آهنگی اضافه نشده است.</p>';return}
+data.forEach(t=>{const c=document.createElement('article');c.className='track';const cover=document.createElement('div');cover.className='cover';cover.textContent='♫';const m=document.createElement('div');m.className='meta';const s=document.createElement('strong');s.textContent=t.title;const sm=document.createElement('small');sm.textContent=t.artist+' • '+t.genre;m.append(s,sm);if(t.url){const a=document.createElement('a');a.href=t.url;a.className='download';a.textContent='دانلود آهنگ';a.setAttribute('download','');a.rel='noopener';m.append(a);const audio=document.createElement('audio');audio.controls=true;audio.preload='none';audio.src=t.url;m.append(audio)}c.append(cover,m);list.append(c)})}
+document.getElementById('year').textContent=new Date().getFullYear();document.getElementById('searchBtn').onclick=render;document.getElementById('q').addEventListener('input',render);render();
+</script></body></html>
