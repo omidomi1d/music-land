@@ -1,3 +1,8 @@
-// برای افزودن آهنگ، یک مورد با همین ساختار اضافه کن.
-// url باید لینک مستقیم فایل صوتی‌ای باشد که اجازه انتشارش را داری.
-window.TRACKS = [];
+window.TRACKS = [
+  {
+    "title": "ببر زخمی",
+    "artist": "شایان یو",
+    "genre": "پاپ",
+    "url": "./music/1796676004160-Babre-Zakhmi-Shayan-Yo-Remix-UpMusics.mp3"
+  }
+];
