@@ -28,5 +28,11 @@ window.TRACKS = [
     "artist": "021k",
     "genre": "رپ",
     "url": "./music/1796753113139-021Kid-Dame-Sobh.mp3"
+  },
+  {
+    "title": "خوشحالم برات",
+    "artist": "شادمهر اقیلی",
+    "genre": "سنتی",
+    "url": "./music/1796753195231-Shadmehr-Aghili-Khoshhalam-Barat.mp3"
   }
 ];
