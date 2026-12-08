@@ -40,5 +40,11 @@ window.TRACKS = [
     "artist": "تتلو،خجسته",
     "genre": "پاپ",
     "url": "./music/1796753242168--.mp3"
+  },
+  {
+    "title": "زنگ ایلامه",
+    "artist": "افشین ازری",
+    "genre": "سنتی",
+    "url": "./music/1796753543884-Afshin-Azari-Zang-Eylama.mp3"
   }
 ];
