@@ -16,5 +16,11 @@ window.TRACKS = [
     "artist": "ناجی",
     "genre": "رپ",
     "url": "./music/1796732630212-Naaji-Bi-Meyl.mp3"
+  },
+  {
+    "title": "مگه نه",
+    "artist": "آرش سرطان",
+    "genre": "رپ",
+    "url": "./music/1796732782003-Saretan-Mage-Na.mp3"
   }
 ];
