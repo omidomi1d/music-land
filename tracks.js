@@ -10,5 +10,11 @@ window.TRACKS = [
     "artist": "امیر تتلو",
     "genre": "پاپ",
     "url": "./music/1796707744039-Amir-Tataloo-Baghalam-Kon.mp3"
+  },
+  {
+    "title": "بی میل",
+    "artist": "ناجی",
+    "genre": "رپ",
+    "url": "./music/1796732630212-Naaji-Bi-Meyl.mp3"
   }
 ];
