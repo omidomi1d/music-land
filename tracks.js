@@ -34,5 +34,11 @@ window.TRACKS = [
     "artist": "شادمهر اقیلی",
     "genre": "سنتی",
     "url": "./music/1796753195231-Shadmehr-Aghili-Khoshhalam-Barat.mp3"
+  },
+  {
+    "title": "نرو",
+    "artist": "تتلو،خجسته",
+    "genre": "پاپ",
+    "url": "./music/1796753242168--.mp3"
   }
 ];
