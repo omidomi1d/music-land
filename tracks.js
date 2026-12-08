@@ -22,5 +22,11 @@ window.TRACKS = [
     "artist": "آرش سرطان",
     "genre": "رپ",
     "url": "./music/1796732782003-Saretan-Mage-Na.mp3"
+  },
+  {
+    "title": "دم صبح",
+    "artist": "021k",
+    "genre": "رپ",
+    "url": "./music/1796753113139-021Kid-Dame-Sobh.mp3"
   }
 ];
