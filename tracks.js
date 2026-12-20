@@ -46,5 +46,11 @@ window.TRACKS = [
     "artist": "افشین ازری",
     "genre": "سنتی",
     "url": "./music/1796753543884-Afshin-Azari-Zang-Eylama.mp3"
+  },
+  {
+    "title": "کم کم",
+    "artist": "شایان یو",
+    "genre": "پاپ",
+    "url": "./music/1797748289286-Kam-Kam.mp3"
   }
 ];
