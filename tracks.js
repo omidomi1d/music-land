@@ -88,5 +88,11 @@ window.TRACKS = [
     "artist": "۰۲۱کید",
     "genre": "سایر",
     "url": "./music/1798110315074-021Kid-Stress-320-.mp3"
+  },
+  {
+    "title": "جاودان",
+    "artist": "حسین تی ام",
+    "genre": "پاپ",
+    "url": "./music/1798110397997-Hossein-TM-Eysin-Javedan.mp3"
   }
 ];
