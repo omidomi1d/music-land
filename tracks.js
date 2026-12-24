@@ -70,5 +70,11 @@ window.TRACKS = [
     "artist": "حسین تی ام",
     "genre": "رپ",
     "url": "./music/1798110135768-Hossein-TM-555.mp3"
+  },
+  {
+    "title": "البرت انیشتین",
+    "artist": "حسین تی ام",
+    "genre": "پاپ",
+    "url": "./music/1798110194247-Hossein-TM-Albert-Einstein.mp3"
   }
 ];
