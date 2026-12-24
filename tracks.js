@@ -58,5 +58,11 @@ window.TRACKS = [
     "artist": "حسین تی ام",
     "genre": "رپ",
     "url": "./music/1798109998901-Hossein-TM-GTA-6.mp3"
+  },
+  {
+    "title": "ناظم",
+    "artist": "رضا پیشرو",
+    "genre": "رپ",
+    "url": "./music/1798110039977-Reza-Pishro-Nazm-.mp3"
   }
 ];
