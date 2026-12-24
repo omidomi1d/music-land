@@ -76,5 +76,11 @@ window.TRACKS = [
     "artist": "حسین تی ام",
     "genre": "پاپ",
     "url": "./music/1798110194247-Hossein-TM-Albert-Einstein.mp3"
+  },
+  {
+    "title": "هرکی هرجا",
+    "artist": "۰۲۱کید",
+    "genre": "پاپ",
+    "url": "./music/1798110266029-021Kid-Harki-Harja-320-.mp3"
   }
 ];
