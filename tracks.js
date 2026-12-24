@@ -82,5 +82,11 @@ window.TRACKS = [
     "artist": "۰۲۱کید",
     "genre": "پاپ",
     "url": "./music/1798110266029-021Kid-Harki-Harja-320-.mp3"
+  },
+  {
+    "title": "استرس",
+    "artist": "۰۲۱کید",
+    "genre": "سایر",
+    "url": "./music/1798110315074-021Kid-Stress-320-.mp3"
   }
 ];
