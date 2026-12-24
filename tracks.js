@@ -52,5 +52,11 @@ window.TRACKS = [
     "artist": "شایان یو",
     "genre": "پاپ",
     "url": "./music/1797748289286-Kam-Kam.mp3"
+  },
+  {
+    "title": "GTA6 جی تی ای ۶",
+    "artist": "حسین تی ام",
+    "genre": "رپ",
+    "url": "./music/1798109998901-Hossein-TM-GTA-6.mp3"
   }
 ];
