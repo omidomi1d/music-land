@@ -106,5 +106,11 @@ window.TRACKS = [
     "artist": "رضا پیشرو",
     "genre": "رپ",
     "url": "./music/1798471390902-Reza-Pishro-Nazm-.mp3"
+  },
+  {
+    "title": "پایز",
+    "artist": "حسین تی ام",
+    "genre": "رپ",
+    "url": "./music/1798471510018-Hossein-TM-Eysin-Paeiz.mp3"
   }
 ];
