@@ -100,5 +100,11 @@ window.TRACKS = [
     "artist": "حسین تی ام",
     "genre": "رپ",
     "url": "./music/1798471335950-Hossein-TM-Kine.mp3"
+  },
+  {
+    "title": "ناظم",
+    "artist": "رضا پیشرو",
+    "genre": "رپ",
+    "url": "./music/1798471390902-Reza-Pishro-Nazm-.mp3"
   }
 ];
