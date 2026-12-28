@@ -112,5 +112,11 @@ window.TRACKS = [
     "artist": "حسین تی ام",
     "genre": "رپ",
     "url": "./music/1798471510018-Hossein-TM-Eysin-Paeiz.mp3"
+  },
+  {
+    "title": "هیپ هاپ",
+    "artist": "رضا پیشرو",
+    "genre": "رپ",
+    "url": "./music/1798471556691-Reza-Pishro-Hip-Hop-2-.mp3"
   }
 ];
