@@ -94,5 +94,11 @@ window.TRACKS = [
     "artist": "حسین تی ام",
     "genre": "پاپ",
     "url": "./music/1798110397997-Hossein-TM-Eysin-Javedan.mp3"
+  },
+  {
+    "title": "کینه",
+    "artist": "حسین تی ام",
+    "genre": "رپ",
+    "url": "./music/1798471335950-Hossein-TM-Kine.mp3"
   }
 ];
